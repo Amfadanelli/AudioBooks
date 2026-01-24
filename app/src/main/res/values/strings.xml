@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Audio Libros</string>
+    <string name="genre_all">Todos los géneros</string>
+    <string name="genre_epic">Poema épico</string>
+    <string name="genre_s_xix">Literatura siglo XIX</string>
+    <string name="genre_suspense">Suspenso</string>
+    <string name="mc_share_txt">Compartir</string>
+    <string name="mc_delete_txt">Borrar</string>
+    <string name="mc_insert_txt">Insertar</string>
+    <string name="mn_settings_ttl">Preferencias</string>
+    <string name="mn_last_read_ttl">Último leído</string>
+    <string name="mn_search_ttl">Buscar</string>
+    <string name="mn_about_ttl">Acerca de…</string>
+    <string name="msg_about_txt">Mensaje de Acerca De</string>
+</resources>

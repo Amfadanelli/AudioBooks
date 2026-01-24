@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="error_audio_no_play">ERROR: No se puede reproducir</string>
+    <string name="error_media_player_stop">Error en mediaPlayer.stop()</string>
+    <string name="error_not_last_visited">Sin última visita</string>
+</resources>
